@@ -5,7 +5,7 @@ import google.generativeai as genai
 
 api_key = os.environ.get("GEMINI_API_KEY")
 genai.configure(api_key=api_key)
-model = genai.GenerativeModel('gemini-1.5-pro')
+model = genai.GenerativeModel('gemini-pro')
 
 def router_sub_agent(task):
     print(f"\n[🧭 Sub-Agent: Router] Detecting programming language...")
